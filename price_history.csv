@@ -1,0 +1,57 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,fetched_at
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Cauliflower,Other,Local,22/11/2026,500,700,600,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Cucumbar(Kheera),Other,Local,22/11/2026,1200,2000,1600,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Chilly Capsicum,Other,Local,22/11/2026,800,2400,1600,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Green Peas,Other,Local,22/11/2026,5000,6000,5500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Carrot,Other,Local,22/11/2026,2500,3000,2750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Drumstick,Other,Local,22/11/2026,1000,2000,1500,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Papaya,Other,Local,22/11/2026,1500,3000,2250,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Bhindi(Ladies Finger),Other,Local,22/11/2026,2000,3200,2600,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Bitter gourd,Other,Local,22/11/2026,2000,3200,2600,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Ridgeguard(Tori),Other,Local,22/11/2026,2500,3500,3000,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Potato,Other,Local,22/11/2026,500,1300,900,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Cauliflower,Other,Local,22/11/2026,200,1000,600,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Garlic,Other,Local,22/11/2026,9000,14000,11500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Green Chilli,Other,Local,22/11/2026,1500,3000,2250,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Guava,Other,Local,22/11/2026,1400,3800,2600,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Ginger(Green),Other,Local,22/11/2026,2000,5000,3500,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Drumstick,Other,Local,22/11/2026,2300,3200,2750,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Tomato,Other,Local,22/11/2026,500,1400,950,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Green Chilli,Other,Local,22/11/2026,1500,2500,2000,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Lime,Other,Local,22/11/2026,5000,10000,7500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Cabbage,Other,Local,22/11/2026,200,500,350,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Methi(Leaves),Other,Local,22/11/2026,5,10,8,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Spinach,Other,Local,22/11/2026,8,10,9,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Bottle gourd,Other,Local,22/11/2026,900,1200,1050,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Guar,Other,Local,22/11/2026,3000,5000,4000,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Brinjal,Other,Local,22/11/2026,800,2000,1400,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Mousambi(Sweet Lime),Other,Local,22/11/2026,2000,2000,2000,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Ginger(Green),Other,Local,22/11/2026,5000,6000,5500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Bottle gourd,Other,Local,22/11/2026,500,1200,850,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Cucumbar(Kheera),Other,Local,22/11/2026,1000,2500,1750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Bitter gourd,Other,Local,22/11/2026,1000,2500,1750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Tomato,Other,Local,22/11/2026,500,1000,750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Brinjal,Other,Local,22/11/2026,700,2800,1750,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Lime,Other,Local,22/11/2026,2500,3800,3150,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Onion,Other,Local,22/11/2026,1600,4200,2900,2026-11-22 11:06
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar ,Cabbage,Other,Local,22/11/2026,300,500,400,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahuri ,Tomato,Other,Local,22/11/2026,500,1500,1000,2026-11-22 11:06
+Maharashtra,Parbhani,APMC Sonpeth ,Cotton,Other,FAQ,22/11/2026,9450,9550,9500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Beetroot,Other,Local,22/11/2026,1000,2500,1750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Bhindi(Ladies Finger),Other,Local,22/11/2026,2000,5000,3500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Guar,Other,Local,22/11/2026,5000,8000,6500,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Chilly Capsicum,Other,Local,22/11/2026,1000,4500,2750,2026-11-22 11:06
+Maharashtra,Ahilyanagar,APMC Rahata ,Ridgeguard(Tori),Other,Local,22/11/2026,1000,3000,2000,2026-11-22 11:06
+Maharashtra,Pune,Pune(Moshi) ,Bottle gourd,Other,Local,28/11/2026,1000,2000,1500,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Bhindi(Ladies Finger),Other,Local,28/11/2026,2000,3000,2500,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Tomato,Local,Local,28/11/2026,700,1000,850,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Guar,Other,Local,28/11/2026,4000,6000,5000,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Ridgeguard(Tori),Other,Local,28/11/2026,3000,5000,4000,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Ginger(Green),Other,Local,28/11/2026,3000,6000,4500,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Potato,Local,Local,28/11/2026,600,1200,900,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Onion,Local,Local,28/11/2026,1200,4000,2600,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Garlic,Other,Local,28/11/2026,12000,12000,12000,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Beans,Other,Local,28/11/2026,3000,4000,3500,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Peas Wet,Other,Local,28/11/2026,5000,6000,5500,2026-11-28 09:56
+Maharashtra,Pune,Pune(Moshi) ,Green Chilli,Other,Local,28/11/2026,2000,3000,2500,2026-11-28 09:56
+Maharashtra,Raigad,APMC Mangaon ,Rice,Other,Local,28/11/2026,1900,4800,3800,2026-11-28 09:56
